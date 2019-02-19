@@ -5,3 +5,5 @@
 | npm | Repository |
 |-----|------------|
 | [ember-cli-deploy-slack](https://www.npmjs.com/package/ember-cli-deploy-slack) | [ember-cli-deploy/ember-cli-deploy-slack](https://github.com/ember-cli-deploy/ember-cli-deploy-slack) |
+
+- [Mocha](https://mochajs.org/)
