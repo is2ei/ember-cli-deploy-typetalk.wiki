@@ -1,2 +1,3 @@
 - [Ember CLI Deploy](http://ember-cli-deploy.com/)
+- [Documentation](http://ember-cli-deploy.com/docs/v1.0.x/)
 - [Plugins](http://ember-cli-deploy.com/plugins/)
