@@ -1,1 +1,2 @@
+- [Ember CLI Deploy](http://ember-cli-deploy.com/)
 - [Plugins](http://ember-cli-deploy.com/plugins/)
